@@ -1,0 +1,185 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-section .lead {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+/* About Section */
+#about {
+    min-height: 400px;
+}
+
+#about h2 {
+    color: #dc3545;
+    margin-bottom: 2rem;
+}
+
+#about .card {
+    border: none;
+    border-radius: 10px;
+}
+
+/* Services Section */
+#services {
+    min-height: 500px;
+    background-color: #fff;
+}
+
+#services h2 {
+    color: #dc3545;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(220, 53, 69, 0.2);
+}
+
+.card-title {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+/* Contact Section */
+#contact h2 {
+    color: #dc3545;
+}
+
+#contact {
+    min-height: 600px;
+}
+
+.form-control {
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a;
+    margin-top: 3rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+    }
+}
+
+/* Form Validation */
+.form-control.is-invalid {
+    border-color: #dc3545;
+    background-image: none;
+}
+
+.form-control.is-valid {
+    border-color: #28a745;
+    background-image: none;
+}
+
+.invalid-feedback {
+    display: block;
+    color: #dc3545;
+    margin-top: 0.25rem;
+    font-size: 0.875em;
+}
+
+.valid-feedback {
+    display: block;
+    color: #28a745;
+    margin-top: 0.25rem;
+    font-size: 0.875em;
+}
+
+/* Section Spacing */
+section {
+    padding: 60px 0;
+}
+
+h2 {
+    margin-bottom: 2rem;
+}
+
+/* Links */
+a {
+    color: #dc3545;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c82333;
+    text-decoration: underline;
+}
+
+

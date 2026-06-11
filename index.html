@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Malai Enterprises - Manpower Suppliers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+    <img src="logo.png" alt="Shree Malai Logo" height= "90" width="90"
+         style="object-fit: contain; border-radius: 4px;">
+    <span></span> <span class="text-danger">SHREE MALAI</span> ENTERPRISES</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section bg-danger text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">SHREE MALAI ENTERPRISES</h1>
+            <p class="lead mb-4">All Types of Civil & Mechanical Works Manpower Suppliers</p>
+            <a href="#services" class="btn btn-light btn-lg">Get Started</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold">About Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="lead">We are a trusted manpower supplier for all types of civil and mechanical construction works. With years of experience, we provide skilled and trained workers for your construction projects.</p>
+                    <p>Our team is committed to delivering quality service and ensuring project completion on time.</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="card bg-danger text-white">
+                        <div class="card-body">
+                            <h5 class="card-title">Why Choose Us?</h5>
+                            <ul class="list-unstyled">
+                                <li>✓ Experienced Workers</li>
+                                <li>✓ Reliable Service</li>
+                                <li>✓ On-time Delivery</li>
+                                <li>✓ Affordable Rates</li>
+                                <li>✓ Professional Team</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Our Services</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-danger fw-bold">Civil Works</h5>
+                            <p class="card-text">Skilled workers for building construction, excavation, and foundation work.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-danger fw-bold">Mechanical Works</h5>
+                            <p class="card-text">Expert technicians for mechanical installation and maintenance services.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-danger fw-bold">Labour Supply</h5>
+                            <p class="card-text">Trained manpower available for short-term and long-term projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="mb-3 fw-bold">Contact Information</h5>
+                    <div class="mb-3">
+                        <p><strong>Company:</strong> Shree Malai Enterprises</p>
+                        <p><strong>Address:</strong> Room No. 473/4, Laxmi Nagar Society, Near Shankar Temple, Mahul Road, Chembur, Mumbai-400 074</p>
+                        <p><strong>Phone:</strong> <a href="tel:9220941015" class="text-decoration-none">9220941015</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:malaienterprises@gmail.com" class="text-decoration-none">malaienterprises@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h5 class="mb-3 fw-bold">Send us a Message</h5>
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                            <div class="invalid-feedback">
+                                Please provide a valid name.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                            <div class="invalid-feedback">
+                                Please provide a valid email.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="Enter your phone" required>
+                            <div class="invalid-feedback">
+                                Please provide a valid phone number.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Enter your message" required></textarea>
+                            <div class="invalid-feedback">
+                                Please provide a message.
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p>&copy; 2026 Shree Malai Enterprises. All rights reserved.</p>
+            <p>All Types of Civil & Mechanical Works Manpower Suppliers</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="validation.js"></script>
+</body>
+</html>
